@@ -1,5 +1,3 @@
-# AgentSDK.nvim
-
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="doc/images/banner-dark.png" />
